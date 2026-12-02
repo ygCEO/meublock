@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<style>
+  body { font: 13px/1.4 system-ui, sans-serif; width: 280px; margin: 0; padding: 14px; color: #18181b; }
+  h1 { font-size: 14px; margin: 0 0 10px; }
+  .site { font-weight: 600; word-break: break-all; }
+  label { display: flex; align-items: center; gap: 8px; margin: 10px 0; cursor: pointer; }
+  .muted { color: #71717a; }
+  h2 { font-size: 12px; margin: 14px 0 6px; text-transform: uppercase; letter-spacing: .04em; color: #71717a; }
+  ul { list-style: none; margin: 0; padding: 0; }
+  li { display: flex; justify-content: space-between; align-items: center; padding: 3px 0; }
+  button { font: inherit; cursor: pointer; border: 1px solid #d4d4d8; background: #fafafa; border-radius: 5px; padding: 1px 7px; }
+  @media (prefers-color-scheme: dark) {
+    body { background: #18181b; color: #f4f4f5; }
+    button { background: #27272a; color: inherit; border-color: #52525b; }
+  }
+</style>
+</head>
+<body>
+  <h1>MeuBlock</h1>
+  <div id="current">
+    <div class="site" id="host"></div>
+    <label><input type="checkbox" id="enabled"> Bloquear login automático neste site</label>
+    <div class="muted" id="count"></div>
+  </div>
+  <div class="muted" id="unsupported" hidden>Página sem suporte (não é http/https).</div>
+  <h2 id="listTitle" hidden>Sites liberados</h2>
+  <ul id="list"></ul>
+  <script src="popup.js"></script>
+</body>
+</html>
